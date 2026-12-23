@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "news": [],
  "papers": [
+  {
+   "title": "Counterfactual Self-Assessments in Evaluation: An Empirical Plausibility Assessment Using Administrative Benchmark Data",
+   "url": "https://doi.org/10.1177/10982140261515591",
+   "doi": "10.1177/10982140261515591",
+   "source": "American Journal of Evaluation",
+   "date": "2026-12-22",
+   "lang": "en"
+  },
+  {
+   "title": "Patent rapid pre-examination and corporate digital innovation",
+   "url": "https://doi.org/10.1080/19439342.2026.2781880",
+   "doi": "10.1080/19439342.2026.2781880",
+   "source": "Journal of Development Effectiveness",
+   "date": "2026-12-21",
+   "lang": "en"
+  },
   {
    "title": "From Classification to Mechanism: Using Nonlinear Program Theory to Understand Evaluation Theory",
    "url": "https://doi.org/10.1177/10982140261516098",
@@ -243,14 +259,6 @@
    "lang": "en"
   },
   {
-   "title": "Centering Historical Legacy: The Role of Positionality in the Practice of Culturally Responsive Evaluation",
-   "url": "https://doi.org/10.1177/10982140261501161",
-   "doi": "10.1177/10982140261501161",
-   "source": "American Journal of Evaluation",
-   "date": "2026-10-29",
-   "lang": "en"
-  },
-  {
    "title": "From participation to evaluative authority: Hybrid monitoring and evaluation systems as negotiated architectures in Mauritania",
    "url": "https://doi.org/10.1177/13563890261493515",
    "doi": "10.1177/13563890261493515",
@@ -339,25 +347,25 @@
    "lang": "en"
   },
   {
-   "title": "Globalization, Capital Taxation, and Development: Evidence from a Macrohistorical Database",
-   "url": "https://doi.org/10.1257/app.20240746",
-   "doi": "10.1257/app.20240746",
+   "title": "Who Gets a Family? The Consequences of Family and Congregate Care Allocation for Child Outcomes",
+   "url": "https://doi.org/10.1257/app.20210798",
+   "doi": "10.1257/app.20210798",
    "source": "American Economic Journal: Applied Economics",
    "date": "2026-10-01",
    "lang": "en"
   },
   {
-   "title": "Early Grade Retention Harms Adult Earnings",
-   "url": "https://doi.org/10.1257/app.20230121",
-   "doi": "10.1257/app.20230121",
+   "title": "From Access to Achievement: The Primary School-Age Impacts of an At-Scale Preschool Construction Program in Highly Deprived Communities",
+   "url": "https://doi.org/10.1257/app.20240364",
+   "doi": "10.1257/app.20240364",
    "source": "American Economic Journal: Applied Economics",
    "date": "2026-10-01",
    "lang": "en"
   },
   {
-   "title": "The Long-Term Effects of Cash Assistance",
-   "url": "https://doi.org/10.1257/app.20210064",
-   "doi": "10.1257/app.20210064",
+   "title": "All Roads Lead to Rome: Global Air Connectivity and Bilateral Trade",
+   "url": "https://doi.org/10.1257/app.20240370",
+   "doi": "10.1257/app.20240370",
    "source": "American Economic Journal: Applied Economics",
    "date": "2026-10-01",
    "lang": "en"
@@ -366,14 +374,6 @@
    "title": "University as a Melting Pot: Long-Term Effects of Internationalization",
    "url": "https://doi.org/10.1257/app.20250329",
    "doi": "10.1257/app.20250329",
-   "source": "American Economic Journal: Applied Economics",
-   "date": "2026-10-01",
-   "lang": "en"
-  },
-  {
-   "title": "Deadwood Labor? The Effects of Eliminating Employment Protection for Older Workers",
-   "url": "https://doi.org/10.1257/app.20250414",
-   "doi": "10.1257/app.20250414",
    "source": "American Economic Journal: Applied Economics",
    "date": "2026-10-01",
    "lang": "en"
@@ -395,25 +395,9 @@
    "lang": "en"
   },
   {
-   "title": "All Roads Lead to Rome: Global Air Connectivity and Bilateral Trade",
-   "url": "https://doi.org/10.1257/app.20240370",
-   "doi": "10.1257/app.20240370",
-   "source": "American Economic Journal: Applied Economics",
-   "date": "2026-10-01",
-   "lang": "en"
-  },
-  {
    "title": "Who Profits from Amateurism? Rent Sharing in Modern College Sports",
    "url": "https://doi.org/10.1257/app.20220595",
    "doi": "10.1257/app.20220595",
-   "source": "American Economic Journal: Applied Economics",
-   "date": "2026-10-01",
-   "lang": "en"
-  },
-  {
-   "title": "Who Gets a Family? The Consequences of Family and Congregate Care Allocation for Child Outcomes",
-   "url": "https://doi.org/10.1257/app.20210798",
-   "doi": "10.1257/app.20210798",
    "source": "American Economic Journal: Applied Economics",
    "date": "2026-10-01",
    "lang": "en"
@@ -427,11 +411,27 @@
    "lang": "en"
   },
   {
-   "title": "Harmony on the airwaves? Evidence from peace radio at the Mali / Niger border",
-   "url": "https://doi.org/10.1080/19439342.2026.2720015",
-   "doi": "10.1080/19439342.2026.2720015",
-   "source": "Journal of Development Effectiveness",
-   "date": "2026-09-29",
+   "title": "Globalization, Capital Taxation, and Development: Evidence from a Macrohistorical Database",
+   "url": "https://doi.org/10.1257/app.20240746",
+   "doi": "10.1257/app.20240746",
+   "source": "American Economic Journal: Applied Economics",
+   "date": "2026-10-01",
+   "lang": "en"
+  },
+  {
+   "title": "Early Grade Retention Harms Adult Earnings",
+   "url": "https://doi.org/10.1257/app.20230121",
+   "doi": "10.1257/app.20230121",
+   "source": "American Economic Journal: Applied Economics",
+   "date": "2026-10-01",
+   "lang": "en"
+  },
+  {
+   "title": "The Long-Term Effects of Cash Assistance",
+   "url": "https://doi.org/10.1257/app.20210064",
+   "doi": "10.1257/app.20210064",
+   "source": "American Economic Journal: Applied Economics",
+   "date": "2026-10-01",
    "lang": "en"
   },
   {
@@ -459,6 +459,14 @@
    "lang": "en"
   },
   {
+   "title": "Harmony on the airwaves? Evidence from peace radio at the Mali / Niger border",
+   "url": "https://doi.org/10.1080/19439342.2026.2720015",
+   "doi": "10.1080/19439342.2026.2720015",
+   "source": "Journal of Development Effectiveness",
+   "date": "2026-09-29",
+   "lang": "en"
+  },
+  {
    "title": "Can peace radio shift social cohesion? Experimental evidence from a one-off narrative exposure in rural Sierra Leone",
    "url": "https://doi.org/10.1080/19439342.2026.2714961",
    "doi": "10.1080/19439342.2026.2714961",
@@ -470,14 +478,6 @@
    "title": "Evaluating the peacebuilding effects of the Juba Peace Agreement on violence against civilians: evidence from an interrupted time series analysis",
    "url": "https://doi.org/10.1080/19439342.2026.2720018",
    "doi": "10.1080/19439342.2026.2720018",
-   "source": "Journal of Development Effectiveness",
-   "date": "2026-09-29",
-   "lang": "en"
-  },
-  {
-   "title": "Multilateral peacebuilding in practice: addressing farmer-herder disputes along the border of Sierra Leone and Guinea",
-   "url": "https://doi.org/10.1080/19439342.2026.2713143",
-   "doi": "10.1080/19439342.2026.2713143",
    "source": "Journal of Development Effectiveness",
    "date": "2026-09-29",
    "lang": "en"
@@ -558,5 +558,5 @@
   }
  ],
  "nobel": [],
- "daily": "2026-12-22"
+ "daily": "2026-12-23"
 }
