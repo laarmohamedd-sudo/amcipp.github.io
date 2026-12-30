@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "news": [],
  "papers": [
   {
@@ -7,14 +7,6 @@
    "url": "https://doi.org/10.1177/10982140261517672",
    "doi": "10.1177/10982140261517672",
    "source": "American Journal of Evaluation",
-   "date": "2026-12-24",
-   "lang": "en"
-  },
-  {
-   "title": "Transformative learning in policy evaluation of sustainability transitions",
-   "url": "https://doi.org/10.1177/13563890261518194",
-   "doi": "10.1177/13563890261518194",
-   "source": "Evaluation",
    "date": "2026-12-24",
    "lang": "en"
   },
@@ -59,17 +51,17 @@
    "lang": "en"
   },
   {
-   "title": "There Goes the Neighborhood? The Local Impacts of State Policies That Override Municipal Zoning",
-   "url": "https://doi.org/10.1257/app.20250044",
-   "doi": "10.1257/app.20250044",
+   "title": "Luck of the Draw: The Causal Effect of Physicians on Birth Outcomes",
+   "url": "https://doi.org/10.1257/app.20240092",
+   "doi": "10.1257/app.20240092",
    "source": "American Economic Journal: Applied Economics",
    "date": "2026-12-23",
    "lang": "en"
   },
   {
-   "title": "Development Effects of Electrification: Evidence from the Topographic Placement of Hydropower Plants in Brazil: Comment",
-   "url": "https://doi.org/10.1257/app.20230048",
-   "doi": "10.1257/app.20230048",
+   "title": "Time Is Not Money: An Experiment with Community Contribution Requirements in Cash and Labor",
+   "url": "https://doi.org/10.1257/app.20240041",
+   "doi": "10.1257/app.20240041",
    "source": "American Economic Journal: Applied Economics",
    "date": "2026-12-23",
    "lang": "en"
@@ -91,33 +83,17 @@
    "lang": "en"
   },
   {
-   "title": "Forward-Looking Labor Supply Responses to Changes in Pension Wealth: Evidence from Germany",
-   "url": "https://doi.org/10.1257/app.20240822",
-   "doi": "10.1257/app.20240822",
+   "title": "Who Knows? Information Access and Endogenous Network Formation",
+   "url": "https://doi.org/10.1257/app.20230126",
+   "doi": "10.1257/app.20230126",
    "source": "American Economic Journal: Applied Economics",
    "date": "2026-12-23",
    "lang": "en"
   },
   {
-   "title": "Landing on Water: Air Interdiction, Drug-Trafficking Displacement, and Violence in the Brazilian Amazon",
-   "url": "https://doi.org/10.1257/app.20240737",
-   "doi": "10.1257/app.20240737",
-   "source": "American Economic Journal: Applied Economics",
-   "date": "2026-12-23",
-   "lang": "en"
-  },
-  {
-   "title": "Luck of the Draw: The Causal Effect of Physicians on Birth Outcomes",
-   "url": "https://doi.org/10.1257/app.20240092",
-   "doi": "10.1257/app.20240092",
-   "source": "American Economic Journal: Applied Economics",
-   "date": "2026-12-23",
-   "lang": "en"
-  },
-  {
-   "title": "Time Is Not Money: An Experiment with Community Contribution Requirements in Cash and Labor",
-   "url": "https://doi.org/10.1257/app.20240041",
-   "doi": "10.1257/app.20240041",
+   "title": "Class Disparities and Discrimination in Traffic Stops and Searches",
+   "url": "https://doi.org/10.1257/app.20250397",
+   "doi": "10.1257/app.20250397",
    "source": "American Economic Journal: Applied Economics",
    "date": "2026-12-23",
    "lang": "en"
@@ -131,17 +107,33 @@
    "lang": "en"
   },
   {
-   "title": "Willingness to Pay for Workplace Amenities",
-   "url": "https://doi.org/10.1257/app.20250146",
-   "doi": "10.1257/app.20250146",
+   "title": "Development Effects of Electrification: Evidence from the Topographic Placement of Hydropower Plants in Brazil: Comment",
+   "url": "https://doi.org/10.1257/app.20230048",
+   "doi": "10.1257/app.20230048",
    "source": "American Economic Journal: Applied Economics",
    "date": "2026-12-23",
    "lang": "en"
   },
   {
-   "title": "Class Disparities and Discrimination in Traffic Stops and Searches",
-   "url": "https://doi.org/10.1257/app.20250397",
-   "doi": "10.1257/app.20250397",
+   "title": "There Goes the Neighborhood? The Local Impacts of State Policies That Override Municipal Zoning",
+   "url": "https://doi.org/10.1257/app.20250044",
+   "doi": "10.1257/app.20250044",
+   "source": "American Economic Journal: Applied Economics",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "title": "Landing on Water: Air Interdiction, Drug-Trafficking Displacement, and Violence in the Brazilian Amazon",
+   "url": "https://doi.org/10.1257/app.20240737",
+   "doi": "10.1257/app.20240737",
+   "source": "American Economic Journal: Applied Economics",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "title": "Forward-Looking Labor Supply Responses to Changes in Pension Wealth: Evidence from Germany",
+   "url": "https://doi.org/10.1257/app.20240822",
+   "doi": "10.1257/app.20240822",
    "source": "American Economic Journal: Applied Economics",
    "date": "2026-12-23",
    "lang": "en"
@@ -379,17 +371,17 @@
    "lang": "en"
   },
   {
-   "title": "Whose Evidence, Whose Judgment? The Cultural Constitution of Evaluation's Core Concepts",
-   "url": "https://doi.org/10.1177/10982140261478539",
-   "doi": "10.1177/10982140261478539",
+   "title": "Reflection on “Lessons from Hawai‘i in Building an Ecology of Knowledge”",
+   "url": "https://doi.org/10.1177/10982140261469809",
+   "doi": "10.1177/10982140261469809",
    "source": "American Journal of Evaluation",
    "date": "2026-11-04",
    "lang": "en"
   },
   {
-   "title": "Reflection on “Lessons from Hawai‘i in Building an Ecology of Knowledge”",
-   "url": "https://doi.org/10.1177/10982140261469809",
-   "doi": "10.1177/10982140261469809",
+   "title": "Whose Evidence, Whose Judgment? The Cultural Constitution of Evaluation's Core Concepts",
+   "url": "https://doi.org/10.1177/10982140261478539",
+   "doi": "10.1177/10982140261478539",
    "source": "American Journal of Evaluation",
    "date": "2026-11-04",
    "lang": "en"
@@ -467,17 +459,25 @@
    "lang": "en"
   },
   {
-   "title": "Evaluating the peacebuilding effects of the Juba Peace Agreement on violence against civilians: evidence from an interrupted time series analysis",
-   "url": "https://doi.org/10.1080/19439342.2026.2720018",
-   "doi": "10.1080/19439342.2026.2720018",
+   "title": "Effects of promoting conflict management: evidence from Guatemala’s Polochic Valley",
+   "url": "https://doi.org/10.1080/19439342.2026.2712305",
+   "doi": "10.1080/19439342.2026.2712305",
    "source": "Journal of Development Effectiveness",
    "date": "2026-09-29",
    "lang": "en"
   },
   {
-   "title": "Effects of promoting conflict management: evidence from Guatemala’s Polochic Valley",
-   "url": "https://doi.org/10.1080/19439342.2026.2712305",
-   "doi": "10.1080/19439342.2026.2712305",
+   "title": "Rigorously evaluating peacebuilding interventions: a brief review and introduction to the special issue",
+   "url": "https://doi.org/10.1080/19439342.2026.2715933",
+   "doi": "10.1080/19439342.2026.2715933",
+   "source": "Journal of Development Effectiveness",
+   "date": "2026-09-29",
+   "lang": "en"
+  },
+  {
+   "title": "Can peace radio shift social cohesion? Experimental evidence from a one-off narrative exposure in rural Sierra Leone",
+   "url": "https://doi.org/10.1080/19439342.2026.2714961",
+   "doi": "10.1080/19439342.2026.2714961",
    "source": "Journal of Development Effectiveness",
    "date": "2026-09-29",
    "lang": "en"
@@ -558,5 +558,5 @@
   }
  ],
  "nobel": [],
- "daily": "2026-12-29"
+ "daily": "2026-12-30"
 }
