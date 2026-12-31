@@ -1,12 +1,28 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "news": [],
  "papers": [
+  {
+   "title": "Targeted maximum likelihood estimation on a variable importance measure for heterogeneous treatment effects",
+   "url": "https://doi.org/10.1515/jci-2026-0022",
+   "doi": "10.1515/jci-2026-0022",
+   "source": "Journal of Causal Inference",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
   {
    "title": "Mining Student Voices: A Text-Mining Case Application for Evaluating Open-Ended Responses in a First-Generation Student Support Program",
    "url": "https://doi.org/10.1177/10982140261517672",
    "doi": "10.1177/10982140261517672",
    "source": "American Journal of Evaluation",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
+  {
+   "title": "Transformative learning in policy evaluation of sustainability transitions",
+   "url": "https://doi.org/10.1177/13563890261518194",
+   "doi": "10.1177/13563890261518194",
+   "source": "Evaluation",
    "date": "2026-12-24",
    "lang": "en"
   },
@@ -43,73 +59,9 @@
    "lang": "en"
   },
   {
-   "title": "Quantifying the Role of Firms in Intergenerational Mobility",
-   "url": "https://doi.org/10.1257/app.20240450",
-   "doi": "10.1257/app.20240450",
-   "source": "American Economic Journal: Applied Economics",
-   "date": "2026-12-23",
-   "lang": "en"
-  },
-  {
-   "title": "Luck of the Draw: The Causal Effect of Physicians on Birth Outcomes",
-   "url": "https://doi.org/10.1257/app.20240092",
-   "doi": "10.1257/app.20240092",
-   "source": "American Economic Journal: Applied Economics",
-   "date": "2026-12-23",
-   "lang": "en"
-  },
-  {
    "title": "Time Is Not Money: An Experiment with Community Contribution Requirements in Cash and Labor",
    "url": "https://doi.org/10.1257/app.20240041",
    "doi": "10.1257/app.20240041",
-   "source": "American Economic Journal: Applied Economics",
-   "date": "2026-12-23",
-   "lang": "en"
-  },
-  {
-   "title": "Scars of War: The Legacy of WWI Deaths on Civic Capital and Combat Motivation",
-   "url": "https://doi.org/10.1257/app.20250070",
-   "doi": "10.1257/app.20250070",
-   "source": "American Economic Journal: Applied Economics",
-   "date": "2026-12-23",
-   "lang": "en"
-  },
-  {
-   "title": "The Geography of Child Penalties and Gender Norms: A Pseudo-Event Study Approach",
-   "url": "https://doi.org/10.1257/app.20240026",
-   "doi": "10.1257/app.20240026",
-   "source": "American Economic Journal: Applied Economics",
-   "date": "2026-12-23",
-   "lang": "en"
-  },
-  {
-   "title": "Who Knows? Information Access and Endogenous Network Formation",
-   "url": "https://doi.org/10.1257/app.20230126",
-   "doi": "10.1257/app.20230126",
-   "source": "American Economic Journal: Applied Economics",
-   "date": "2026-12-23",
-   "lang": "en"
-  },
-  {
-   "title": "Class Disparities and Discrimination in Traffic Stops and Searches",
-   "url": "https://doi.org/10.1257/app.20250397",
-   "doi": "10.1257/app.20250397",
-   "source": "American Economic Journal: Applied Economics",
-   "date": "2026-12-23",
-   "lang": "en"
-  },
-  {
-   "title": "Development Effects of Electrification: Evidence from the Topographic Placement of Hydropower Plants in Brazil: Reply",
-   "url": "https://doi.org/10.1257/app.20240791",
-   "doi": "10.1257/app.20240791",
-   "source": "American Economic Journal: Applied Economics",
-   "date": "2026-12-23",
-   "lang": "en"
-  },
-  {
-   "title": "Development Effects of Electrification: Evidence from the Topographic Placement of Hydropower Plants in Brazil: Comment",
-   "url": "https://doi.org/10.1257/app.20230048",
-   "doi": "10.1257/app.20230048",
    "source": "American Economic Journal: Applied Economics",
    "date": "2026-12-23",
    "lang": "en"
@@ -131,9 +83,73 @@
    "lang": "en"
   },
   {
+   "title": "Development Effects of Electrification: Evidence from the Topographic Placement of Hydropower Plants in Brazil: Reply",
+   "url": "https://doi.org/10.1257/app.20240791",
+   "doi": "10.1257/app.20240791",
+   "source": "American Economic Journal: Applied Economics",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "title": "Scars of War: The Legacy of WWI Deaths on Civic Capital and Combat Motivation",
+   "url": "https://doi.org/10.1257/app.20250070",
+   "doi": "10.1257/app.20250070",
+   "source": "American Economic Journal: Applied Economics",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "title": "The Geography of Child Penalties and Gender Norms: A Pseudo-Event Study Approach",
+   "url": "https://doi.org/10.1257/app.20240026",
+   "doi": "10.1257/app.20240026",
+   "source": "American Economic Journal: Applied Economics",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "title": "Willingness to Pay for Workplace Amenities",
+   "url": "https://doi.org/10.1257/app.20250146",
+   "doi": "10.1257/app.20250146",
+   "source": "American Economic Journal: Applied Economics",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "title": "Quantifying the Role of Firms in Intergenerational Mobility",
+   "url": "https://doi.org/10.1257/app.20240450",
+   "doi": "10.1257/app.20240450",
+   "source": "American Economic Journal: Applied Economics",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "title": "Development Effects of Electrification: Evidence from the Topographic Placement of Hydropower Plants in Brazil: Comment",
+   "url": "https://doi.org/10.1257/app.20230048",
+   "doi": "10.1257/app.20230048",
+   "source": "American Economic Journal: Applied Economics",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "title": "Class Disparities and Discrimination in Traffic Stops and Searches",
+   "url": "https://doi.org/10.1257/app.20250397",
+   "doi": "10.1257/app.20250397",
+   "source": "American Economic Journal: Applied Economics",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
    "title": "Forward-Looking Labor Supply Responses to Changes in Pension Wealth: Evidence from Germany",
    "url": "https://doi.org/10.1257/app.20240822",
    "doi": "10.1257/app.20240822",
+   "source": "American Economic Journal: Applied Economics",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "title": "Who Knows? Information Access and Endogenous Network Formation",
+   "url": "https://doi.org/10.1257/app.20230126",
+   "doi": "10.1257/app.20230126",
    "source": "American Economic Journal: Applied Economics",
    "date": "2026-12-23",
    "lang": "en"
@@ -371,17 +387,17 @@
    "lang": "en"
   },
   {
-   "title": "Reflection on “Lessons from Hawai‘i in Building an Ecology of Knowledge”",
-   "url": "https://doi.org/10.1177/10982140261469809",
-   "doi": "10.1177/10982140261469809",
+   "title": "Whose Evidence, Whose Judgment? The Cultural Constitution of Evaluation's Core Concepts",
+   "url": "https://doi.org/10.1177/10982140261478539",
+   "doi": "10.1177/10982140261478539",
    "source": "American Journal of Evaluation",
    "date": "2026-11-04",
    "lang": "en"
   },
   {
-   "title": "Whose Evidence, Whose Judgment? The Cultural Constitution of Evaluation's Core Concepts",
-   "url": "https://doi.org/10.1177/10982140261478539",
-   "doi": "10.1177/10982140261478539",
+   "title": "Reflection on “Lessons from Hawai‘i in Building an Ecology of Knowledge”",
+   "url": "https://doi.org/10.1177/10982140261469809",
+   "doi": "10.1177/10982140261469809",
    "source": "American Journal of Evaluation",
    "date": "2026-11-04",
    "lang": "en"
@@ -459,25 +475,9 @@
    "lang": "en"
   },
   {
-   "title": "Effects of promoting conflict management: evidence from Guatemala’s Polochic Valley",
-   "url": "https://doi.org/10.1080/19439342.2026.2712305",
-   "doi": "10.1080/19439342.2026.2712305",
-   "source": "Journal of Development Effectiveness",
-   "date": "2026-09-29",
-   "lang": "en"
-  },
-  {
-   "title": "Rigorously evaluating peacebuilding interventions: a brief review and introduction to the special issue",
-   "url": "https://doi.org/10.1080/19439342.2026.2715933",
-   "doi": "10.1080/19439342.2026.2715933",
-   "source": "Journal of Development Effectiveness",
-   "date": "2026-09-29",
-   "lang": "en"
-  },
-  {
-   "title": "Can peace radio shift social cohesion? Experimental evidence from a one-off narrative exposure in rural Sierra Leone",
-   "url": "https://doi.org/10.1080/19439342.2026.2714961",
-   "doi": "10.1080/19439342.2026.2714961",
+   "title": "Multilateral peacebuilding in practice: addressing farmer-herder disputes along the border of Sierra Leone and Guinea",
+   "url": "https://doi.org/10.1080/19439342.2026.2713143",
+   "doi": "10.1080/19439342.2026.2713143",
    "source": "Journal of Development Effectiveness",
    "date": "2026-09-29",
    "lang": "en"
@@ -558,5 +558,5 @@
   }
  ],
  "nobel": [],
- "daily": "2026-12-30"
+ "daily": "2026-12-31"
 }
